@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:09:59",
+ "updated": "2026-12-05T08:35:33",
  "events": {
   "280341": {
    "id": "280341",
@@ -23,9 +23,9 @@
    "booking": "https://tickets.cinemacity.cz/order/280341",
    "soldOut": false,
    "presentationCode": "280341",
-   "availabilityRatio": 0.1195,
+   "availabilityRatio": 0.1221,
    "capacity": 385,
-   "freeSeats": 46
+   "freeSeats": 47
   },
   "280344": {
    "id": "280344",
@@ -49,9 +49,9 @@
    "booking": "https://tickets.cinemacity.cz/order/280344",
    "soldOut": false,
    "presentationCode": "280344",
-   "availabilityRatio": 0.426,
+   "availabilityRatio": 0.4234,
    "capacity": 385,
-   "freeSeats": 164
+   "freeSeats": 163
   },
   "280346": {
    "id": "280346",
@@ -413,9 +413,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267906",
    "soldOut": false,
    "presentationCode": "267906",
-   "availabilityRatio": 0.0597,
+   "availabilityRatio": 0.0649,
    "capacity": 385,
-   "freeSeats": 23
+   "freeSeats": 25
   },
   "267908": {
    "id": "267908",
@@ -543,9 +543,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267913",
    "soldOut": false,
    "presentationCode": "267913",
-   "availabilityRatio": 0.0364,
+   "availabilityRatio": 0.0338,
    "capacity": 385,
-   "freeSeats": 14
+   "freeSeats": 13
   },
   "267914": {
    "id": "267914",
@@ -621,9 +621,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267916",
    "soldOut": false,
    "presentationCode": "267916",
-   "availabilityRatio": 0.0597,
+   "availabilityRatio": 0.0649,
    "capacity": 385,
-   "freeSeats": 23
+   "freeSeats": 25
   },
   "267922": {
    "id": "267922",
@@ -751,9 +751,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291585",
    "soldOut": false,
    "presentationCode": "291585",
-   "availabilityRatio": 0.2286,
+   "availabilityRatio": 0.2234,
    "capacity": 385,
-   "freeSeats": 88
+   "freeSeats": 86
   },
   "291586": {
    "id": "291586",
@@ -881,9 +881,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291590",
    "soldOut": false,
    "presentationCode": "291590",
-   "availabilityRatio": 0.2416,
+   "availabilityRatio": 0.2364,
    "capacity": 385,
-   "freeSeats": 93
+   "freeSeats": 91
   },
   "291591": {
    "id": "291591",
