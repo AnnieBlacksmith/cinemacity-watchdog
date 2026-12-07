@@ -34,7 +34,7 @@ jobs:
       - name: Zkontrolovat rozpis
         id: watch
         env:
-          FILM_PATTERN: dun
+          FILM_PATTERN: "část třetí"
           AUDITORIUM_PATTERN: imax
         run: |
           python3 watch.py \
